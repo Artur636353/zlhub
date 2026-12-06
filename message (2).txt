@@ -37,7 +37,6 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub0/no/refs/he
             end)
         ]]
 
-
         local q = queue_on_teleport or queueonteleport
         if q then
             q(code)
